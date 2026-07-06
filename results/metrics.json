@@ -1,0 +1,40 @@
+{
+  "results": {
+    "LogisticRegression": {
+      "accuracy": 0.87,
+      "precision": 0.8,
+      "recall": 0.8235,
+      "f1_score": 0.8116,
+      "roc_auc": 0.9519
+    },
+    "DecisionTree": {
+      "accuracy": 0.805,
+      "precision": 0.6883,
+      "recall": 0.7794,
+      "f1_score": 0.731,
+      "roc_auc": 0.8193
+    },
+    "RandomForest": {
+      "accuracy": 0.85,
+      "precision": 0.8065,
+      "recall": 0.7353,
+      "f1_score": 0.7692,
+      "roc_auc": 0.9311
+    },
+    "GradientBoosting": {
+      "accuracy": 0.87,
+      "precision": 0.8088,
+      "recall": 0.8088,
+      "f1_score": 0.8088,
+      "roc_auc": 0.9371
+    },
+    "SVM": {
+      "accuracy": 0.87,
+      "precision": 0.8281,
+      "recall": 0.7794,
+      "f1_score": 0.803,
+      "roc_auc": 0.9322
+    }
+  },
+  "best_model": "LogisticRegression"
+}
